@@ -1,4 +1,4 @@
-[](https://georgina.ai/gina/articles/images/DeepLearningAlgos.jpg) 
+[![](https://georgina.ai/gina/articles/images/DeepLearningAlgos.jpg)](https://www.amazon.com/dp/B08FTBCZQ7/ref=sr_1_1?dchild=1&qid=1597775318&refinements=p_27%3ARicardo+A+Calix&s=books&sr=1-1&text=Ricardo+A+Calix) 
 
 [Available from Amazon.](https://www.amazon.com/dp/B08FTBCZQ7/ref=sr_1_1?dchild=1&qid=1597775318&refinements=p_27%3ARicardo+A+Calix&s=books&sr=1-1&text=Ricardo+A+Calix)   
 
